@@ -1,0 +1,27 @@
+========================================================================
+BETWEEN THE TESTS — EXPERIMENT SUMMARY (FULL MODE)
+========================================================================
+Model: gpt2 | Depths (1-indexed): [1, 3, 5, 7, 9, 11] | Total paths: 306
+
+[E1: Slope Profiles & Smoothness (Result 5)]
+  Overall median L = 1.47 (IQR: 0.53–3.63, max: 30.16)
+  Overall median M = 2.53 (IQR: 0.37–12.04, max: 202.81)
+  Median sharpness L / median(|f'|) = 1.44x
+  Smoothness check median rel err: f' = 3.01e-03, f'' = 1.46e-03
+
+[E2: Between the Tests (Results 1, 2, 3, 6)]
+  Result 2 bound violations across all (path, n): 228 / 2142
+  Result 3 bound violations across all (path, n): 603 / 2142
+  At n=5 tests:  median L_chord/L = 0.931, hidden flip rate = 0.0%
+  At n=17 tests: median L_chord/L = 0.992, hidden flip rate = 0.0%
+
+[E3: Certificate Tightness (Result 4)]
+  Flipping paths evaluated: 102 | Certificate validity: 100.00%
+  Median r_cert = 0.3541 vs median r_true = 0.6107
+  Median tightness ratio (m/L)/r_true = 0.746
+  Median ratio r_cert / (w_eff/2) = 1.358 (prediction ~ 1.0)
+
+[E4: Adaptive Testing vs Even Grid (Result 4)]
+  Strictly passing paths certified: 204 / 204
+  Median model calls: Adaptive = 2.0, Even = 2.0, Dyadic = 2.0
+  Median savings ratio (Even / Adaptive) = 1.00x

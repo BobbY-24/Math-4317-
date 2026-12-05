@@ -1,0 +1,26 @@
+=== E2 BOUND EXCESS CHECK ===
+Result 2: raw=228, >5e-5=0, max_excess=0.000e+00
+Result 3: raw=603, >5e-5=0, max_excess=2.094e-05
+
+=== E2 LAYER 1 DIFFERENT_ANSWERS (MEDIAN) ===
+         L_chord_ratio  L_grad_ratio  r2_tightness  r3_tightness
+n_tests                                                         
+3               0.3957        0.9020        0.3267        0.4427
+5               0.7077        0.9020        0.2192        0.5808
+9               0.8988        0.9375        0.1395        0.8473
+17              0.9588        0.9951        0.0832        0.9613
+33              0.9917        0.9971        0.0427        0.9852
+65              0.9982        0.9986        0.0217        0.9940
+129             0.9995        0.9998        0.0109        0.9986
+
+=== E4 PASSING PREFIX [0, 0.95*r_true] (102/102 certified) ===
+Median calls -> Adaptive: 3.0, Even: 3.0, Dyadic: 3.0
+Speedup vs Even -> median: 1.00x, mean: 1.16x, max: 2.67x
+       n_adaptive  n_even  n_dyadic  savings_vs_even
+depth                                               
+0             5.0     4.0       5.0             1.33
+2             3.0     4.0       5.0             1.33
+4             3.0     4.0       5.0             1.33
+6             3.0     3.0       3.0             1.00
+8             3.0     3.0       3.0             1.00
+10            2.0     2.0       2.0             1.00
